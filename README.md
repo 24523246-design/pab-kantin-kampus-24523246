@@ -1,7 +1,10 @@
-# Kuis PAB — Kantin Kampus (Starter)
+# Latihan PAB — Kantin Kampus (Starter)
 
-Proyek starter untuk Kuis Pengembangan Aplikasi Bergerak (SIF502), studi kasus
-**Kantin Kampus**. Baca naskah soal kuis sebelum mulai.
+> **Repository ini untuk LATIHAN**, bukan untuk kuis yang dinilai. Gunakan untuk
+> berlatih format dan alur pengerjaan kuis sebelum kuis sebenarnya.
+
+Proyek starter untuk latihan Pengembangan Aplikasi Bergerak (SIF502), studi kasus
+**Kantin Kampus**. Baca naskah soal latihan sebelum mulai.
 
 > Saat mengumpulkan, ganti seluruh isi README ini dengan jawaban yang diminta
 > pada Bagian I naskah soal (maksimal 3 baris).
@@ -39,4 +42,4 @@ app/src/main/java/id/uii/pab/kantinkampus/
 - Tulis kode hanya di bagian bertanda `// TODO`.
 - Jangan mengubah `build.gradle.kts`, menambah library, atau menambah dependency.
 - Aplikasi harus berjalan tanpa internet.
-- Commit dan push ke repository Anda sebelum waktu kuis berakhir.
+- Commit dan push ke repository Anda sebelum waktu latihan berakhir.
