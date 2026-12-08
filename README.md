@@ -4,7 +4,8 @@
 > berlatih format dan alur pengerjaan kuis sebelum kuis sebenarnya.
 
 Proyek starter untuk latihan Pengembangan Aplikasi Bergerak (SIF502), studi kasus
-**Kantin Kampus**. Baca naskah soal latihan sebelum mulai.
+**Kantin Kampus**. Baca naskah soal latihan sebelum mulai:
+[Naskah-Soal-Kantin-Kampus.pdf](Naskah-Soal-Kantin-Kampus.pdf).
 
 > Saat mengumpulkan, ganti seluruh isi README ini dengan jawaban yang diminta
 > pada Bagian I naskah soal (maksimal 3 baris).
