@@ -44,3 +44,8 @@ app/src/main/java/id/uii/pab/kantinkampus/
 - Jangan mengubah `build.gradle.kts`, menambah library, atau menambah dependency.
 - Aplikasi harus berjalan tanpa internet.
 - Commit dan push ke repository Anda sebelum waktu latihan berakhir.
+
+## Yang Telah Dilakukan
+
+Layar yang dibuat: Layar Daftar Menu (MenuListScreen) dan Layar Detail Menu (MenuDetailScreen).
+UI: MainActivity.kt, MenuListScreen.kt, MenuDetailScreen.kt | ViewModel: MenuViewModel.kt | Repository: MenuRepository.kt, MenuData.kt.
