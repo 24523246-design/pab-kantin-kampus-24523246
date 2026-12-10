@@ -30,24 +30,35 @@ fun KantinApp() {
     val navController = rememberNavController()
     val viewModel: MenuViewModel = viewModel()
 
-    NavHost(navController = navController, startDestination = "list") {
+    LaunchedEffect(Unit) {
+        viewModel.loadMenus()
+    }
+
+    NavHost(
+        navController = navController,
+        startDestination = "list"
+    ) {
         composable("list") {
-            // TODO T2: Panggil loadMenus() satu kali saat layar tampil:
-            //  LaunchedEffect(Unit) { viewModel.loadMenus() }
-
-            // TODO T1: Tampilkan MenuListScreen dengan:
-            //  - menus = dummyMenus  (sementara; di T2 ganti dengan viewModel.menus)
-            //  - isLoading = false  (sementara; di T2 ganti dengan viewModel.isLoading)
-            //  - onMenuClick = { id -> navController.navigate("detail/$id") }
+            MenuListScreen(
+                menus = viewModel.menus,
+                isLoading = viewModel.isLoading,
+                onMenuClick = { id ->
+                    navController.navigate("detail/$id")
+                },
+                onRefresh = {
+                    viewModel.loadMenus()
+                }
+            )
         }
-
-        // TODO T1: Tambahkan route detail di sini:
-        //  composable("detail/{menuId}") { backStackEntry ->
-        //      val menuId = backStackEntry.arguments?.getString("menuId")?.toIntOrNull() ?: 0
-        //      Tampilkan MenuDetailScreen dengan:
-        //      - menu = dummyMenus.find { it.id == menuId }
-        //        (di T2 ganti dengan viewModel.getMenuById(menuId))
-        //      - onBack = { navController.popBackStack() }
-        //  }
+        composable("detail/{menuId}") { backStackEntry ->
+            val menuId = backStackEntry.arguments?.getString("menuId")?.toIntOrNull() ?: 0
+            val selectedMenu = viewModel.getMenuById(menuId)
+            MenuDetailScreen(
+                menu = selectedMenu,
+                onBack = {
+                    navController.popBackStack()
+                }
+            )
+        }
     }
 }
